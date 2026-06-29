@@ -1,0 +1,15 @@
+{
+  "briefStatus": "skipped",
+  "briefText": null,
+  "selectedHarness": "pi",
+  "projectName": "WP08 Generated Starter",
+  "projectSlug": "wp08-generated-starter",
+  "producer": {
+    "kind": "agent",
+    "id": "i-15a-create-command",
+    "name": "@vibe-engineer/cli",
+    "version": "1.0.0",
+    "runId": "635e7b98-2a85-4370-a81c-c06673cb93bb"
+  },
+  "generatedAt": "2026-06-29T13:02:45.281Z"
+}
